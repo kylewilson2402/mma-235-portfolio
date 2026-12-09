@@ -44,11 +44,17 @@ h1, h2, p, figure, ol { margin: 0; padding: 0; }
 .project h2 span { font-size: 16px; }
 .note { color: var(--muted); margin: 4px 0 0 32px; max-width: 52ch; }
 .project > :is(img, .grid, .plate) { margin-top: 32px; }
-.project > .grid + .grid { margin-top: 16px; }
+.project > .grid + .grid, .project > .plate + .plate, .project > .plate + .grid, .project > img + .grid { margin-top: 16px; }
+.version { display: flex; justify-content: space-between; align-items: baseline; margin: 56px 0 0 32px; padding-top: 12px; border-top: 1px solid var(--rule); }
+.project > .note + .version { margin-top: 40px; }
+.version h3 { margin: 0; font-size: 16px; font-weight: 500; }
+.version a { font-size: 14px; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+.version + img { margin-top: 20px; }
 
 .grid { display: grid; gap: 16px; }
 .grid--2 { grid-template-columns: 1fr 1fr; }
 .grid--4 { grid-template-columns: repeat(4, 1fr); }
+.grid--3 { grid-template-columns: repeat(3, 1fr); }
 .grid--4 img, .bordered { outline: 1px solid rgba(42,32,27,.12); outline-offset: -1px; }
 
 figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
@@ -84,6 +90,8 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
   .intro h1 { font-size: 32px; }
   .project { padding-bottom: 72px; }
   .grid--4 { grid-template-columns: 1fr 1fr; }
+  .grid--3 { grid-template-columns: 1fr; }
+  .version { margin-left: 0; }
   .grid--2 { grid-template-columns: 1fr; }
   .plate { padding: 28px; }
   .grid--2 .plate { padding: 28px; }
