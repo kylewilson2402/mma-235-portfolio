@@ -33,6 +33,7 @@ h1, h2, p, figure, ol { margin: 0; padding: 0; }
 /* intro */
 .intro { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; padding: 96px 0 72px; }
 .intro h1 { font-size: 40px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; }
+.dl { display: inline-block; margin-top: 14px; font-size: 14px; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 .toc { list-style: none; columns: 2; column-gap: 32px; font-size: 15px; }
 .toc li { break-inside: avoid; }
 .toc a { display: block; padding: 4px 0; }
